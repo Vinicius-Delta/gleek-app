@@ -1,0 +1,206 @@
+@import "tailwindcss";
+
+/* Gleek design tokens ("Poster Yellow" direction). Defined from the approved design, not extracted from legacy code. */
+@theme {
+  --color-ground: #fbf6e9;
+  --color-panel: #ffffff;
+  --color-ink: #1a1208;
+  --color-muted: #5e5540;
+  --color-hair: #e4dcc6;
+  --color-tint: #f4eedc;
+  --color-tint-soft: #faf5e6;
+  --color-accent: #d3122b;
+  --color-accent-dark: #b80f25;
+  --color-gold: #f9b912;
+  --color-sleeve-brown: #3b2a0e;
+
+  --font-sans: var(--font-poppins), system-ui, sans-serif;
+  --font-display: var(--font-lilita), Futura, sans-serif;
+
+  --radius-panel: 20px;
+  --radius-ctl: 14px;
+
+  --shadow-hard: 3px 3px 0 #1a1208;
+  --shadow-hard-sm: 2px 2px 0 #1a1208;
+}
+
+@layer base {
+  html,
+  body {
+    background: var(--color-ground);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    font-size: 14px;
+    line-height: 20px;
+    -webkit-font-smoothing: antialiased;
+  }
+  button {
+    font-family: inherit;
+    cursor: pointer;
+  }
+  input[type="search"]::-webkit-search-cancel-button {
+    -webkit-appearance: none;
+    appearance: none;
+  }
+  :is(button, a, input):focus-visible {
+    outline: 3px solid var(--color-accent);
+    outline-offset: 2px;
+  }
+}
+
+@layer components {
+  .panel {
+    background: var(--color-panel);
+    border: 2px solid var(--color-ink);
+    border-radius: var(--radius-panel);
+    box-shadow: var(--shadow-hard);
+  }
+  .scroll-hidden {
+    scrollbar-width: none;
+  }
+  .scroll-hidden::-webkit-scrollbar {
+    display: none;
+  }
+  /* The record: a flat disc with a hairline ring, sliding out from behind the sleeve. */
+  .disc {
+    position: absolute;
+    left: 3px;
+    top: 3px;
+    box-sizing: border-box;
+    width: 144px;
+    height: 144px;
+    border-radius: 50%;
+    border: 2px solid var(--color-ink);
+    background: var(--color-ink);
+    /* Resting position is driven by Motion (VinylHero); the fallback keeps the disc tucked out if JS is late. */
+    transform: translateX(70px);
+  }
+  /* A groove glint so the settle rotation reads on an otherwise rotationally symmetric disc. */
+  .disc::after {
+    content: "";
+    position: absolute;
+    inset: 7px;
+    border-radius: 50%;
+    border: 2px solid transparent;
+    border-top-color: rgb(255 255 255 / 0.2);
+  }
+  .disc::before {
+    content: "";
+    position: absolute;
+    inset: 18px;
+    border-radius: 50%;
+    border: 1px solid rgb(255 255 255 / 0.14);
+  }
+  .disc-label {
+    position: absolute;
+    inset: 34px;
+    z-index: 1;
+    border-radius: 50%;
+    background: var(--color-accent);
+  }
+  .disc-label::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: 6px;
+    height: 6px;
+    margin: -3px;
+    border-radius: 50%;
+    background: var(--color-ground);
+  }
+}
+
+/* ---------------------------------------------------------------------------
+   View Transitions (React <ViewTransition> + Next <Link transitionTypes>).
+   Cross-route only: shared sleeve morphs and directional page slides.
+   In-page motion lives in Motion (see lib/motion.ts).
+--------------------------------------------------------------------------- */
+:root {
+  --vt-exit: 150ms;
+  --vt-enter: 220ms;
+  --vt-move: 280ms;
+}
+
+/* Let clicks through the transition overlay so rapid taps are never swallowed. */
+::view-transition {
+  pointer-events: none;
+}
+
+/* Shared record sleeve: glides between list rows / pick card and the song hero. */
+::view-transition-group(.sleeve-morph) {
+  animation-duration: 320ms;
+  animation-timing-function: cubic-bezier(0.22, 0.9, 0.26, 1);
+}
+
+/* Directional slides: forward drill-in moves content left, back reverses. */
+::view-transition-old(.nav-forward) {
+  --slide-offset: -40px;
+  animation:
+    var(--vt-exit) ease-in both vt-fade reverse,
+    var(--vt-move) ease-in-out both vt-slide reverse;
+}
+::view-transition-new(.nav-forward) {
+  --slide-offset: 40px;
+  animation:
+    var(--vt-enter) ease-out var(--vt-exit) both vt-fade,
+    var(--vt-move) ease-in-out both vt-slide;
+}
+::view-transition-old(.nav-back) {
+  --slide-offset: 40px;
+  animation:
+    var(--vt-exit) ease-in both vt-fade reverse,
+    var(--vt-move) ease-in-out both vt-slide reverse;
+}
+::view-transition-new(.nav-back) {
+  --slide-offset: -40px;
+  animation:
+    var(--vt-enter) ease-out var(--vt-exit) both vt-fade,
+    var(--vt-move) ease-in-out both vt-slide;
+}
+
+@keyframes vt-fade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+@keyframes vt-slide {
+  from {
+    translate: var(--slide-offset);
+  }
+  to {
+    translate: 0;
+  }
+}
+
+/* Floating tab bar stays put above sliding content. */
+::view-transition-group(tab-bar) {
+  animation: none;
+  z-index: 100;
+}
+::view-transition-old(tab-bar) {
+  display: none;
+}
+::view-transition-new(tab-bar) {
+  animation: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-old(*),
+  ::view-transition-new(*),
+  ::view-transition-group(*) {
+    animation-duration: 0s !important;
+    animation-delay: 0s !important;
+  }
+}
+
+/* Untyped navigations (TabBar switches): a quick crossfade, never a sideways slide. */
+::view-transition-old(.nav-fade) {
+  animation: 120ms ease-in both vt-fade reverse;
+}
+::view-transition-new(.nav-fade) {
+  animation: 180ms ease-out 100ms both vt-fade;
+}

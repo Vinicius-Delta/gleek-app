@@ -1,0 +1,515 @@
+{
+  "songs": {
+    "dont-stop-believin": {
+      "altTitles": [
+        "Don't Stop Believing",
+        "Dont Stop Believin",
+        "Dont Stop Believing"
+      ],
+      "tone": "red",
+      "listen": {
+        "spotifyUrl": "https://open.spotify.com/track/220f4kVP5JnK14ad4fXUNj"
+      },
+      "performances": {
+        "S1E01": {
+          "singers": {
+            "characterIds": [
+              "rachel-berry",
+              "finn-hudson"
+            ],
+            "ensembles": [
+              "New Directions"
+            ],
+            "singerDisplay": "Rachel & Finn with New Directions"
+          },
+          "sceneContext": "New Directions performs in the auditorium, convincing Will Schuester to stay as director.",
+          "listen": {
+            "spotifyUrl": "https://open.spotify.com/track/220f4kVP5JnK14ad4fXUNj",
+            "youtubeUrl": "https://www.youtube.com/watch?v=HTU-txwcQ28"
+          }
+        },
+        "S1E05": {
+          "singers": {
+            "characterIds": [
+              "quinn-fabray",
+              "finn-hudson"
+            ],
+            "ensembles": [
+              "New Directions"
+            ],
+            "singerDisplay": "Quinn & Finn with New Directions"
+          },
+          "sceneContext": "Quinn steps into Rachel's lead part during rehearsal after Rachel quits for the school musical."
+        },
+        "S1E13": {
+          "singers": {
+            "characterIds": [],
+            "ensembles": [
+              "Haverbrook Deaf Choir"
+            ],
+            "singerDisplay": "Haverbrook Deaf Choir"
+          },
+          "sceneContext": "Haverbrook Deaf Choir performs New Directions' leaked Sectionals number before their turn."
+        },
+        "S1E22": {
+          "singers": {
+            "characterIds": [
+              "rachel-berry",
+              "finn-hudson"
+            ],
+            "ensembles": [
+              "New Directions"
+            ],
+            "singerDisplay": "New Directions"
+          },
+          "sceneContext": "New Directions reprises their signature Journey anthem during the Regionals competition.",
+          "listen": {
+            "youtubeUrl": "https://www.youtube.com/watch?v=S8fWnsJ7W4Y"
+          }
+        },
+        "S4E19": {
+          "sceneContext": "Rachel auditions for Fanny Brice in Funny Girl while imagining the original New Directions beside her."
+        },
+        "S5E13": {
+          "sceneContext": "The graduating seniors and remaining New Directions members reunite in the choir room for a farewell reprise."
+        },
+        "S6E12": {
+          "sceneContext": "Flashback to the original New Directions lineup rehearsing their signature anthem in 2009."
+        }
+      }
+    },
+    "somebody-to-love-queen": {
+      "tone": "ink",
+      "listen": {
+        "spotifyUrl": "https://open.spotify.com/track/1u38HeSyPXhlcpWgjqMrpt",
+        "youtubeUrl": "https://www.youtube.com/watch?v=poLwFwfSpNI"
+      },
+      "performances": {
+        "S1E05": {
+          "sceneContext": "New Directions closes their Invitationals set after Rachel rejoins the club."
+        }
+      }
+    },
+    "defying-gravity": {
+      "tone": "brown",
+      "listen": {
+        "spotifyUrl": "https://open.spotify.com/track/10CZD1cXjKkLyxLRVhssSq",
+        "youtubeUrl": "https://www.youtube.com/watch?v=30XNe8VWPGw"
+      },
+      "performances": {
+        "S1E09": {
+          "singers": {
+            "characterIds": [
+              "kurt-hummel",
+              "rachel-berry"
+            ],
+            "ensembles": [],
+            "singerDisplay": "Rachel & Kurt"
+          },
+          "sceneContext": "Rachel and Kurt face off in a diva-off for the high-F solo while Burt faces harassment."
+        },
+        "S5E12": {
+          "sceneContext": "Mercedes joins Kurt and Rachel to turn their Season 1 diva-off into an iconic trio reprise."
+        }
+      }
+    },
+    "halo-walking-on-sunshine": {
+      "isMashup": true,
+      "mashupParts": [
+        "Halo",
+        "Walking on Sunshine"
+      ],
+      "altTitles": [
+        "Halo",
+        "Walking on Sunshine",
+        "Halo/Walking on Sunshine"
+      ],
+      "tone": "red",
+      "listen": {
+        "spotifyUrl": "https://open.spotify.com/track/2xHWa9ak3AwyGRu5VfkyHN",
+        "youtubeUrl": "https://www.youtube.com/watch?v=-VQVdaEfTSw"
+      },
+      "performances": {
+        "S1E06": {
+          "singers": {
+            "characterIds": [],
+            "ensembles": [
+              "New Directions females"
+            ],
+            "singerDisplay": "New Directions females"
+          },
+          "sceneContext": "The girls deliver an energetic mash-up after Terri slips them pseudoephedrine tablets."
+        }
+      }
+    },
+    "its-my-life-confessions-part-ii": {
+      "isMashup": true,
+      "mashupParts": [
+        "It's My Life",
+        "Confessions Part II"
+      ],
+      "altTitles": [
+        "It's My Life",
+        "Confessions Part II",
+        "Confessions Part 2"
+      ],
+      "performances": {
+        "S1E06": {
+          "sceneContext": "The boys compete in the Vitamin D mash-up showdown with choreographed energy."
+        }
+      }
+    },
+    "sweet-caroline": {
+      "tone": "outline",
+      "listen": {
+        "youtubeUrl": "https://www.youtube.com/watch?v=N9xdooOCv3c"
+      },
+      "performances": {
+        "S1E08": {
+          "singers": {
+            "characterIds": [
+              "puck"
+            ],
+            "ensembles": [
+              "New Directions"
+            ],
+            "singerDisplay": "Puck with New Directions"
+          },
+          "sceneContext": "Puck serenades Rachel in the choir room with New Directions backing him up."
+        }
+      }
+    },
+    "take-a-bow": {
+      "tone": "red",
+      "listen": {
+        "youtubeUrl": "https://www.youtube.com/watch?v=B0Lfmhi6JjU"
+      },
+      "performances": {
+        "S1E02": {
+          "sceneContext": "Rachel sings a heartbreak ballad in the auditorium after Finn breaks things off."
+        }
+      }
+    },
+    "bust-your-windows": {
+      "tone": "ink",
+      "listen": {
+        "spotifyUrl": "https://open.spotify.com/track/65HrT2ABF6eXT9ZLDMtWAW",
+        "youtubeUrl": "https://www.youtube.com/watch?v=g1ZGnGcavik"
+      },
+      "performances": {
+        "S1E03": {
+          "sceneContext": "Mercedes belts out her frustration and smashes Kurt's windshield after he rejects her."
+        }
+      }
+    },
+    "true-colors": {
+      "tone": "brown",
+      "listen": {
+        "youtubeUrl": "https://www.youtube.com/watch?v=qtkYB1nkiqE"
+      },
+      "performances": {
+        "S1E11": {
+          "sceneContext": "Tina leads New Directions in a stripped-down performance after opening up to Artie."
+        }
+      }
+    },
+    "on-my-own": {
+      "tone": "ink",
+      "performances": {
+        "S1E01": {
+          "sceneContext": "Rachel auditions for glee club with a Les Misérables showstopper."
+        }
+      }
+    },
+    "keep-holding-on": {
+      "tone": "outline",
+      "performances": {
+        "S1E07": {
+          "sceneContext": "New Directions rallies around Quinn after Jacob publishes news of her pregnancy."
+        },
+        "S5E12": {
+          "sceneContext": "Puck leads New Directions in an emotional anniversary reprise dedicated to Quinn."
+        }
+      }
+    },
+    "and-i-am-telling-you-im-not-going": {
+      "altTitles": [
+        "And I Am Telling You"
+      ],
+      "tone": "brown",
+      "performances": {
+        "S1E13#1": {
+          "sceneContext": "Mercedes claims her Sectionals spotlight after earning a standing ovation from the club."
+        },
+        "S1E13#2": {
+          "sceneContext": "Jane Addams Girls Choir performs New Directions' leaked ballad on the Sectionals stage."
+        }
+      }
+    },
+    "dont-rain-on-my-parade": {
+      "tone": "red",
+      "listen": {
+        "spotifyUrl": "https://open.spotify.com/track/2EhJ6LtTgs9XLsdswTUA8W"
+      },
+      "performances": {
+        "S1E13": {
+          "sceneContext": "Rachel improvises a showstopping Funny Girl solo at Sectionals when their setlist is stolen."
+        },
+        "S5E09": {
+          "sceneContext": "Santana auditions to be Rachel's Funny Girl understudy with Rachel's signature solo."
+        }
+      }
+    },
+    "my-life-would-suck-without-you": {
+      "listen": {
+        "spotifyUrl": "https://open.spotify.com/track/2i1ol2iNBjSYuYjyEBayi8"
+      },
+      "performances": {
+        "S1E13": {
+          "sceneContext": "New Directions celebrates their Sectionals win back in the choir room with Will."
+        }
+      }
+    },
+    "gives-you-hell": {
+      "listen": {
+        "spotifyUrl": "https://open.spotify.com/track/25CoZHwtqxtHxZFL1HsBgR"
+      },
+      "performances": {
+        "S1E14": {
+          "sceneContext": "Rachel fires back at Finn in the choir room after he breaks up with her."
+        }
+      }
+    },
+    "no-air": {
+      "listen": {
+        "spotifyUrl": "https://open.spotify.com/track/4cgxlIT2tdrW5KfwpT2MNH"
+      }
+    },
+    "like-a-prayer": {
+      "tone": "red",
+      "performances": {
+        "S1E15": {
+          "sceneContext": "New Directions performs Madonna's anthem backed by a full gospel choir."
+        }
+      }
+    },
+    "jessies-girl": {
+      "listen": {
+        "spotifyUrl": "https://open.spotify.com/track/65klpPui3MA4pECkG4fcRx"
+      },
+      "performances": {
+        "S1E18": {
+          "sceneContext": "Finn channels his jealousy over Rachel and Jesse in the choir room."
+        }
+      }
+    },
+    "i-dreamed-a-dream": {
+      "tone": "outline",
+      "performances": {
+        "S1E19": {
+          "sceneContext": "Rachel and Shelby Corcoran duet on stage in a dreamlike auditorium sequence."
+        }
+      }
+    },
+    "bad-romance": {
+      "listen": {
+        "spotifyUrl": "https://open.spotify.com/track/44s1Mo2sSpCdIqBLOgriXW"
+      },
+      "performances": {
+        "S1E20": {
+          "sceneContext": "The New Directions girls and Kurt debut homemade Lady Gaga costumes."
+        }
+      }
+    },
+    "bohemian-rhapsody": {
+      "tone": "ink",
+      "performances": {
+        "S1E22": {
+          "sceneContext": "Jesse leads Vocal Adrenaline at Regionals while Quinn goes into labor."
+        }
+      }
+    },
+    "to-sir-with-love": {
+      "altTitles": [
+        "To Sir With Love"
+      ],
+      "tone": "ink",
+      "performances": {
+        "S1E22": {
+          "sceneContext": "New Directions dedicates an emotional thank-you ballad to Will after Regionals."
+        }
+      }
+    },
+    "toxic": {
+      "tone": "red",
+      "performances": {
+        "S2E02": {
+          "sceneContext": "Will joins New Directions at a school assembly for a high-energy Britney Spears tribute."
+        },
+        "S5E12": {
+          "sceneContext": "Santana, Brittany, and Quinn reunite as the Unholy Trinity in the auditorium."
+        }
+      }
+    },
+    "teenage-dream": {
+      "tone": "red",
+      "performances": {
+        "S2E06": {
+          "singers": {
+            "characterIds": [
+              "blaine-anderson"
+            ],
+            "ensembles": [
+              "Dalton Academy Warblers"
+            ],
+            "singerDisplay": "Blaine with Dalton Academy Warblers"
+          },
+          "sceneContext": "Blaine leads the Dalton Academy Warblers in Kurt's first glimpse of their staircase entrance."
+        }
+      }
+    },
+    "teenage-dream-acoustic-version": {
+      "altTitles": [
+        "Teenage Dream"
+      ],
+      "tone": "red",
+      "performances": {
+        "S4E04": {
+          "sceneContext": "Blaine performs a raw acoustic piano version at Callbacks while facing his breakup with Kurt."
+        }
+      }
+    },
+    "valerie": {
+      "tone": "brown",
+      "performances": {
+        "S2E09": {
+          "sceneContext": "Santana takes lead vocals as New Directions competes at Sectionals."
+        },
+        "S5E12": {
+          "sceneContext": "Santana and Brittany reprise Santana's breakout number in the choir room."
+        }
+      }
+    },
+    "thriller-heads-will-roll": {
+      "isMashup": true,
+      "mashupParts": [
+        "Thriller",
+        "Heads Will Roll"
+      ],
+      "altTitles": [
+        "Thriller",
+        "Heads Will Roll",
+        "Thriller / Heads Will Roll"
+      ],
+      "tone": "ink",
+      "performances": {
+        "S2E11": {
+          "sceneContext": "New Directions and the McKinley football team unite for a zombie halftime show."
+        }
+      }
+    },
+    "loser-like-me": {
+      "tone": "red",
+      "performances": {
+        "S2E16": {
+          "sceneContext": "New Directions wins Regionals with an original anthem celebrating outcasts."
+        }
+      }
+    },
+    "loser-like-me-acoustic": {
+      "altTitles": [
+        "Loser Like Me"
+      ],
+      "tone": "ink",
+      "performances": {
+        "S5E13": {
+          "sceneContext": "Blaine, Sam, Tina, and Artie perform an acoustic graduation farewell version."
+        }
+      }
+    },
+    "i-feel-pretty-unpretty": {
+      "isMashup": true,
+      "mashupParts": [
+        "I Feel Pretty",
+        "Unpretty"
+      ],
+      "altTitles": [
+        "I Feel Pretty",
+        "Unpretty",
+        "I Feel Pretty / Unpretty"
+      ],
+      "tone": "outline",
+      "performances": {
+        "S2E18": {
+          "sceneContext": "Rachel and Quinn share a quiet duet about self-acceptance across parallel scenes."
+        }
+      }
+    },
+    "rumour-has-it-someone-like-you": {
+      "isMashup": true,
+      "mashupParts": [
+        "Rumour Has It",
+        "Someone Like You"
+      ],
+      "altTitles": [
+        "Rumour Has It",
+        "Someone Like You",
+        "Rumor Has It / Someone Like You"
+      ],
+      "tone": "ink",
+      "performances": {
+        "S3E06": {
+          "sceneContext": "The Troubletones bring down the auditorium with an Adele mash-up during the Mash Off."
+        }
+      }
+    },
+    "we-are-young": {
+      "tone": "red",
+      "performances": {
+        "S3E08": {
+          "sceneContext": "New Directions and the former Troubletones reunite in the auditorium."
+        }
+      }
+    },
+    "smooth-criminal": {
+      "tone": "ink",
+      "performances": {
+        "S3E11": {
+          "sceneContext": "Santana and Sebastian duel vocally in the auditorium backed by twin cellists."
+        }
+      }
+    },
+    "the-scientist": {
+      "tone": "brown",
+      "performances": {
+        "S4E04": {
+          "sceneContext": "Four couples reflect on heartbreak in a parallel montage across New York and Lima."
+        }
+      }
+    },
+    "make-you-feel-my-love": {
+      "tone": "outline",
+      "performances": {
+        "S5E03": {
+          "sceneContext": "Rachel sings an emotional tribute to Finn in the choir room."
+        }
+      }
+    },
+    "chandelier": {
+      "tone": "red",
+      "performances": {
+        "S6E11": {
+          "sceneContext": "Madison leads New Directions in a theatrical Sectionals-prep rehearsal performance."
+        }
+      }
+    },
+    "i-lived": {
+      "tone": "red",
+      "performances": {
+        "S6E13": {
+          "sceneContext": "The full Glee cast returns to the McKinley auditorium stage for the series finale curtain call."
+        }
+      }
+    }
+  }
+}
